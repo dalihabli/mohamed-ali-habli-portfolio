@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { GithubLogo, LinkedinLogo, TwitterLogo, PaperPlaneTilt } from 'phosphor-react';
+import { GithubLogo, LinkedinLogo, TwitterLogo, PaperPlaneTilt, IdentificationCard } from 'phosphor-react';
 import { Button } from './ui/button';
 import { useToast } from '../hooks/use-toast';
 import emailjs from 'emailjs-com';
@@ -98,7 +98,7 @@ const ContactSection = () => {
       const serviceId = 'service_zulw6n6';
       const templateId = 'template_brx9omg';
       const userId = 'qCnktrRdVEF_1TYbr';
-      
+
       await emailjs.send(
         serviceId,
         templateId,
@@ -114,7 +114,7 @@ const ContactSection = () => {
         title: "Message Sent!",
         description: "Thank you for reaching out. I'll get back to you soon.",
       });
-      
+
       setFormData({ name: '', email: '', message: '' });
     } catch (error) {
       console.error('Failed to send email:', error);
@@ -141,7 +141,12 @@ const ContactSection = () => {
       label: "LinkedIn",
       color: "hover:text-neon-cyan"
     },
-   
+    {
+      icon: IdentificationCard,
+      href: "/dali.pdf",
+      label: "CV",
+      color: "hover:text-neon-purple"
+    },
   ];
 
   return (
@@ -208,8 +213,8 @@ const ContactSection = () => {
                 />
               </div>
 
-              <Button 
-                type="submit" 
+              <Button
+                type="submit"
                 disabled={isSubmitting}
                 className="submit-btn btn-futuristic w-full hover-glow"
               >
@@ -234,23 +239,23 @@ const ContactSection = () => {
               <h3 className="text-2xl font-bold text-gradient-primary mb-6">
                 Get In Touch
               </h3>
-              
+
               <div className="space-y-4 mb-8">
                 <div>
                   <p className="text-muted-foreground mb-2">Email</p>
-                  <a 
-                    href="mailto:mohamed.ali@email.com" 
+                  <a
+                    href="mailto:mohamed.ali@email.com"
                     className="text-foreground hover:text-primary transition-smooth"
                   >
                     hablimohamedali1@gmail.com
                   </a>
                 </div>
-                
+
                 <div>
                   <p className="text-muted-foreground mb-2">Location</p>
                   <p className="text-foreground">Tunis , Tunisie</p>
                 </div>
-                
+
                 <div>
                   <p className="text-muted-foreground mb-2">Response Time</p>
                   <p className="text-foreground">Usually within 24 hours</p>
@@ -270,10 +275,10 @@ const ContactSection = () => {
                       className={`social-icon glass p-3 rounded-xl ${social.color} transition-smooth hover-glow group`}
                       aria-label={social.label}
                     >
-                      <social.icon 
-                        size={24} 
+                      <social.icon
+                        size={24}
                         weight="light"
-                        className="group-hover:scale-110 transition-smooth" 
+                        className="group-hover:scale-110 transition-smooth"
                       />
                     </a>
                   ))}
