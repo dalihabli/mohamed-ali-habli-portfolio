@@ -134,15 +134,14 @@ const AboutSection = () => {
                 About Me
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-              I am a full-stack developer, graduated from GoMyCode in 2023, specializing in JavaScript, 
-              ReactJS, NodeJS, NestJS, and Tailwind CSS. 
-              With hands-on experience and a passion for innovation, 
-              I have created various personal projects 
-              that showcase my ability to design and implement complete web solutions. 
-              My versatility allows me to efficiently handle all aspects of development, 
-              from initial design to ongoing maintenance, always focusing on user experience. 
-              Constantly striving for excellence, I am always exploring new technologies and best practices 
-              to stay at the forefront of web development.
+              Full-Stack Developer experienced in building scalable web applications, production-grade REST APIs, and automation tools.
+I work mainly with JavaScript/TypeScript (Node.js, NestJS, React, Next.js) and Python for scripting, automation, and backend tasks.
+
+I’ve contributed to production systems at Altagidit, improving performance, building new features, and collaborating within Agile/Scrum workflows.
+
+Technical focus: JavaScript, TypeScript, Python, Node.js, NestJS, Express, React, Next.js, SQL, MongoDB, Docker, Linux, Automation.
+
+Passionate about solving complex problems, optimising architectures, and building reliable software.
               </p>
              
             </div>
