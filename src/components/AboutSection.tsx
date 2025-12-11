@@ -141,7 +141,7 @@ I’ve contributed to production systems at Altagidit, improving performance, bu
 
 Technical focus: JavaScript, TypeScript, Python, Node.js, NestJS, Express, React, Next.js, SQL, MongoDB, Docker, Linux, Automation.
 
-Passionate about solving complex problems, optimising architectures, and building reliable software.
+Passionate about solving complex problems, optimising architectures, and building reliable software.e
               </p>
              
             </div>

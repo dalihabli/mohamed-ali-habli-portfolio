@@ -247,7 +247,7 @@ const ContactSection = () => {
                     href="mailto:mohamed.ali@email.com"
                     className="text-foreground hover:text-primary transition-smooth"
                   >
-                    hablimohamedali1@gmail.com
+                    hablimohamedali19@gmail.com
                   </a>
                 </div>
 
