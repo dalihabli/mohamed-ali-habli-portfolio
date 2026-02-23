@@ -143,7 +143,7 @@ const ContactSection = () => {
     },
     {
       icon: IdentificationCard,
-      href: "/dali.pdf",
+      href: "/Mohamed Ali Cv.pdf",
       label: "CV",
       color: "hover:text-neon-purple"
     },
