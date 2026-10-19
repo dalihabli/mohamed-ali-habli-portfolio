@@ -134,15 +134,11 @@ const AboutSection = () => {
                 About Me
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-              Full-Stack Developer experienced in building scalable web applications, production-grade REST APIs, and automation tools.
-I work mainly with JavaScript/TypeScript (Node.js, NestJS, React, Next.js) and Python for scripting, automation, and backend tasks.
+           Full-Stack Developer specialized in building cybersecurity platforms and scalable web applications. I design attack surface management, OT/ICS analysis and OSINT-driven intelligence tools, with production-ready REST and gRPC APIs, graph-based data models and automation workflows.
 
-I’ve contributed to production systems at Altagidit, improving performance, building new features, and collaborating within Agile/Scrum workflows.
+I work mainly with TypeScript/JavaScript (React, Next.js, NestJS), Python (FastAPI) and Go. At Altadigit, I built several production platforms, including CyberRadar, a security platform for Souliton Cybersecurity, working in Agile/Scrum teams.
 
-Technical focus: JavaScript, TypeScript, Python, Node.js, NestJS, Express, React, Next.js, SQL, MongoDB, Docker, Linux, Automation.
-
-Passionate about solving complex problems, optimising architectures, and building reliable software.e
-              </p>
+I enjoy solving complex problems and delivering reliable, high-quality software.</p>
              
             </div>
 

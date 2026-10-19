@@ -11,8 +11,17 @@ const ProjectsSection = () => {
   const projectsRef = useRef<HTMLDivElement>(null);
 
   const projects = [
-    {
+     {
       id: 1,
+      title: "GO CRM",
+      description: "CRM – Full-Stack Property Management System Built a scalable property management platform with 39 RESTful APIs, role-based access control (13 granular permissions), automated invoicing, payment tracking, maintenance management, and real-time analytics.",
+      tech: ["React", "NestJs", "TypeScript", "PostgreSQL", "JWT"],
+      image: "/lovable-uploads/smartcrm.png",
+      github: "#",
+      live: "https://crm.mti-event.com"
+    },
+    {
+      id: 2,
       title: "Tunisie RouteSafe",
       description: "Tunisia RoadSafe - Making Tunisia's roads safer, one report at a time! 🇹🇳🚗💨",
       tech: ["Vite", "NestJs", "SQL", "TailwindCss"],
@@ -21,7 +30,7 @@ const ProjectsSection = () => {
       live: "https://tunisia-roadsafe-frontend.vercel.app/"
     },
     {
-      id: 2,
+      id: 3,
       title: "Dashtracer Platform",
       description: "Notre application est une plateforme complète dédiée aux créateurs TikTok et aux agences. Elle permet aux streamers de suivre leurs performances (revenus, lives, diamants, objectifs), gérer leur profil, consulter les messages de l’agence, accéder à des ressources utiles, et participer à des événements. L’agence dispose d’un espace d’administration pour gérer les créateurs, suivre les données TikTok, planifier des tournois, lancer des campagnes publicitaires et générer des rapports. L’application propose une interface mobile et web, un système de ticketing, des notifications push, une authentification sécurisée et une gestion avancée des rôles (Admin, Manager, Créateur). Des modules évolutifs enrichissent l’expérience avec des fonctionnalités marketing, événementielles et de communication ciblée.",
       tech: ["React", "Node", "MongoDB", "TailwindCss"],
@@ -30,7 +39,7 @@ const ProjectsSection = () => {
       live: "https://www.dashtracer.com/"
     },
     {
-      id: 3,
+      id: 4,
       title: "E-Commerce Platform",
       description: "Modern e-commerce solution with real-time inventory management .",
       tech: ["React", "Css",],
@@ -39,7 +48,7 @@ const ProjectsSection = () => {
       live: "#"
     },
     {
-      id: 4,
+      id: 5,
       title: "Tik Tak Toe Game",
       description: "Tic Tac game that allows the user to play with the computer.",
       tech: ["Html", "Css", "jquery"],
@@ -48,7 +57,7 @@ const ProjectsSection = () => {
       live: "#"
     },
     {
-      id: 5,
+      id: 6,
       title: "Streaming App",
       description: "Youtube clone using React, Node, MongoDB and Firebase. MERN stack video app tutorial with Redux Toolkit, JWT Cookies and Firebase Storage.",
       tech: ["ReactJs", "Css", "Expressjs", "MongoDB", "Firebase"],
@@ -57,7 +66,7 @@ const ProjectsSection = () => {
       live: "#"
     },
     {
-      id: 6,
+      id: 7,
       title: "Real Estate Portal",
       description: "Comprehensive real estate platform with virtual tours and AI-powered search.",
       tech: ["Next.js", "Nest.js", "AI", "MongoDB", "TailwindCss"],
@@ -66,7 +75,7 @@ const ProjectsSection = () => {
       live: "https://srv938070.hstgr.cloud/"
     },
     {
-      id: 7,
+      id: 8,
       title: "websiteMovie",
       description: "websiteMovie is a website that allows you to search for movies and watch them online.",
       tech: ["Html", "Css", "Bootstrap"],
@@ -75,7 +84,7 @@ const ProjectsSection = () => {
       live: "#"
     },
     {
-      id: 8,
+      id: 9,
       title: "Airbnb",
       description: "Airbnb is a website that lets you find and book unique homes, apartments, and vacation rentals around the world.",
       tech: ["NextJS", "Nodejs", "Expressjs", "MongoDB", "TailwindCss"],
@@ -84,7 +93,7 @@ const ProjectsSection = () => {
       live: "#"
     },
     {
-      id: 9,
+      id: 10,
       title: "Ai Email Assistant",
       description: "Productivity meets Automation! I’ve been working on an AI Email Assistant workflow that integrates Gmail, Google Calendar, and Sheets to make email and task management effortless. The workflow can: Automatically manage and label emails Create and track calendar events Summarize and organize important information in Google Sheets This project is a step toward smarter, more efficient email management — reducing manual effort and giving more time for what really matters. 🚀 Always excited to learn, build, and share automation ideas with the community!",
       tech: ["N8N"],
